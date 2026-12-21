@@ -2003,6 +2003,140 @@ textarea {
     }
 }
 
+/* ============================================================
+   17. 答辩演示（首页入口 + defense.html 逐页浏览）
+   ============================================================ */
+
+/* 17.1 首页影像区下方的入口按钮行 */
+.deck-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 22px;
+    align-items: center;
+}
+
+.deck-cta__down {
+    font-family: var(--sans);
+    font-size: .82rem;
+    letter-spacing: .08em;
+    color: var(--ink-light);
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--line);
+    transition: color .3s var(--ease), border-color .3s var(--ease);
+}
+
+.deck-cta__down:hover {
+    color: var(--cinnabar);
+    border-color: var(--cinnabar);
+}
+
+/* 17.2 演示页顶部的操作条 */
+.slides-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+    border: 1px solid var(--line);
+    background: var(--paper-warm);
+}
+
+.slides-bar__link {
+    font-family: var(--sans);
+    font-size: .82rem;
+    letter-spacing: .06em;
+    color: var(--ink-light);
+    text-decoration: none;
+    transition: color .3s var(--ease);
+}
+
+.slides-bar__link:hover {
+    color: var(--cinnabar);
+}
+
+.slides-bar__tip {
+    font-family: var(--sans);
+    font-size: .74rem;
+    letter-spacing: .08em;
+    color: var(--ink-light);
+    margin-left: auto;
+}
+
+/* 17.3 逐页浏览的幻灯片卡片 */
+.slides {
+    display: grid;
+    gap: 30px;
+}
+
+.slide-page {
+    margin: 0;
+    border: 1px solid var(--line);
+    background: #fff;
+    box-shadow: var(--shadow-m);
+    overflow: hidden;
+    transition: transform .45s var(--ease), box-shadow .45s var(--ease);
+}
+
+.slide-page:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-l);
+}
+
+.slide-page img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--paper-deep);
+}
+
+.slide-page__no {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 11px 18px;
+    border-top: 1px solid var(--line);
+    background: var(--paper-warm);
+    font-family: var(--sans);
+    font-size: .76rem;
+    letter-spacing: .06em;
+    color: var(--ink-light);
+}
+
+.slide-page__no b {
+    font-weight: 600;
+    color: var(--cinnabar);
+    letter-spacing: .1em;
+}
+
+.slide-page__no span:last-child {
+    font-size: .68rem;
+    letter-spacing: .18em;
+    color: rgba(27, 26, 24, .34);
+}
+
+@media (max-width: 620px) {
+    .slides-bar {
+        padding: 14px 16px;
+    }
+
+    .slides-bar__tip {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .slide-page__no {
+        padding: 9px 13px;
+        font-size: .68rem;
+    }
+
+    .slide-page__no span:last-child {
+        display: none;
+    }
+}
+
 /* 尊重"减少动态效果"的系统偏好 */
 @media (prefers-reduced-motion: reduce) {
 
