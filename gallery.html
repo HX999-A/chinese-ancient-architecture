@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>地域流派 · 一方水土一方屋｜营造</title>
+    <meta name="description" content="徽派马头墙、江南园林、闽西土楼、北京四合院、楼阁式木塔，从地域差异看中国古建筑的多样性。">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" title="返回首页">
+                <span class="brand__seal">营</span>
+                <span class="brand__text">
+                    <span class="brand__name">营造</span>
+                    <span class="brand__sub">Chinese Architecture</span>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="主导航">
+                <a href="index.html">首页</a>
+                <a href="history.html">千年营造</a>
+                <a href="structure.html">榫卯斗拱</a>
+                <a href="gallery.html" class="is-active">地域流派</a>
+                <a href="visit.html">游赏指南</a>
+            </nav>
+
+            <button class="audio-btn" type="button" aria-label="开关背景音乐">
+                <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <em>音乐 关</em>
+            </button>
+
+            <button class="nav-toggle" type="button" aria-label="展开导航菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <audio id="bgm" src="audio/guzheng-ambient.mp3" loop preload="none"></audio>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero__bg" style="background-image:url('images/courtyard.jpg')" role="img"
+                aria-label="北京四合院中的垂花门与抄手游廊"></div>
+            <div class="wrap">
+                <nav class="crumb" aria-label="当前位置">
+                    <a href="index.html">首页</a><span>/</span><em>地域流派</em>
+                </nav>
+                <p class="page-hero__no">CHAPTER 03</p>
+                <h1 class="page-hero__title">地域流派</h1>
+                <p class="page-hero__desc">
+                    同一套木构逻辑，落到不同的山水与气候里，就长成了不同的样子：
+                    北方要挡风，江南要透气，闽西要防匪，徽州要防火。
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 图鉴 ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">鉴</span>
+                        <h2 class="sec-head__title">
+                            六帧图鉴
+                            <em>Gallery</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">点击任意图片可放大查看，支持 Esc 键关闭。</p>
+                </div>
+
+                <div class="gallery">
+                    <figure class="gal-item gal-item--wide reveal" data-cap="徽州古村落 · 白墙黛瓦，马头墙层层跌落">
+                        <img src="images/huizhou.jpg" alt="徽州古村落的马头墙与雨后青石板路" loading="lazy" width="1100"
+                            height="1466">
+                        <figcaption class="gal-cap"><strong>徽州 · 马头墙</strong><span>ANHUI</span></figcaption>
+                    </figure>
+
+                    <figure class="gal-item gal-item--wide reveal" data-delay="1" data-cap="江南园林 · 月洞门框住一院竹影">
+                        <img src="images/garden-moon.jpg" alt="苏州园林中的圆形月洞门与竹影湖石" loading="lazy" width="1200"
+                            height="900">
+                        <figcaption class="gal-cap"><strong>江南 · 月洞门</strong><span>SUZHOU</span></figcaption>
+                    </figure>
+
+                    <figure class="gal-item reveal" data-delay="2" data-cap="福建土楼 · 夯土环廊，以圆为城">
+                        <img src="images/tulou.jpg" alt="福建土楼内部圆形夯土墙与环形木廊" loading="lazy" width="1200"
+                            height="900">
+                        <figcaption class="gal-cap"><strong>闽西 · 土楼</strong><span>FUJIAN</span></figcaption>
+                    </figure>
+
+                    <figure class="gal-item reveal" data-cap="北京四合院 · 垂花门与抄手游廊">
+                        <img src="images/courtyard.jpg" alt="北京四合院庭院中的垂花门与游廊" loading="lazy" width="1200"
+                            height="900">
+                        <figcaption class="gal-cap"><strong>北京 · 四合院</strong><span>BEIJING</span></figcaption>
+                    </figure>
+
+                    <figure class="gal-item reveal" data-delay="1" data-cap="楼阁式木塔 · 层层出檐，斗拱密布">
+                        <img src="images/pagoda.jpg" alt="楼阁式木塔层层出檐的仰视景象" loading="lazy" width="1100"
+                            height="1650">
+                        <figcaption class="gal-cap"><strong>晋北 · 木塔</strong><span>SHANXI</span></figcaption>
+                    </figure>
+
+                    <figure class="gal-item gal-item--full reveal" data-delay="2" data-cap="紫禁城角楼 · 九梁十八柱七十二脊">
+                        <img src="images/corner-tower.jpg" alt="雪夜中的宫城角楼与水面倒影" loading="lazy" width="1400"
+                            height="788">
+                        <figcaption class="gal-cap"><strong>北京 · 角楼</strong><span>FORBIDDEN CITY</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 流派卡片 ===== -->
+        <section class="section section--paper">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">派</span>
+                        <h2 class="sec-head__title">
+                            五方之筑
+                            <em>Regional Schools</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">每一种做法背后，都有一个必须解决的生活难题。</p>
+                </div>
+
+                <div class="grid grid--2">
+                    <article class="card reveal">
+                        <p class="card__no">01 / 徽 派</p>
+                        <h3 class="card__title">高墙围出的天井</h3>
+                        <p class="card__text">
+                            徽州人多外出经商，宅子做得小、墙砌得高。马头墙高出屋脊、层层跌落，
+                            作用是把邻家的火隔在墙外；院内只留一方天井采光通风，四水归堂，雨水顺瓦流进自家院子。
+                            所谓"肥水不流外人田"，说的其实是这套排水系统。
+                        </p>
+                    </article>
+
+                    <article class="card reveal" data-delay="1">
+                        <p class="card__no">02 / 江 南 园 林</p>
+                        <h3 class="card__title">把风景借进院子</h3>
+                        <p class="card__text">
+                            苏州的院子面积有限，于是用"障"与"借"造出无限：一道白墙挡住视线，
+                            一个月洞门又把竹影框成画；曲廊故意绕远，让你在同一座园子里反复改变视角。
+                            廊、墙、窗不只是分隔，而是取景框。
+                        </p>
+                    </article>
+
+                    <article class="card reveal" data-delay="2">
+                        <p class="card__no">03 / 闽 西 土 楼</p>
+                        <h3 class="card__title">一座楼就是一个村</h3>
+                        <p class="card__text">
+                            厚达一米多的夯土外墙，底层不开窗，只留一道大门；内圈是木构回廊，一层层环形上升。
+                            几十户同族人住在同一个圆环里，防火、防盗、防兽，也把宗族的秩序围成了一个圈。
+                        </p>
+                    </article>
+
+                    <article class="card reveal">
+                        <p class="card__no">04 / 北 京 四 合 院</p>
+                        <h3 class="card__title">把秩序铺在平面上</h3>
+                        <p class="card__text">
+                            正房坐北朝南，东西厢房对称，长辈住正房，晚辈住厢房，仆役住倒座。
+                            一道垂花门把"外院"与"内院"分开，客人止于外，家事隐于内。
+                            建筑把家庭伦理翻译成了空间语言。
+                        </p>
+                    </article>
+
+                    <article class="card reveal" data-delay="1">
+                        <p class="card__no">05 / 楼 阁 木 塔</p>
+                        <h3 class="card__title">把木构堆到六十米</h3>
+                        <p class="card__text">
+                            应县木塔外观五层、内藏四级暗层，实际九个结构层。每一层都用斗拱与柱网形成刚性环，
+                            层层套叠，像一摞被箍紧的木桶。九百多年里经历多次地震，塔身仍基本挺立。
+                        </p>
+                    </article>
+
+                    <article class="card reveal" data-delay="2">
+                        <p class="card__no">06 / 官 式 建 筑</p>
+                        <h3 class="card__title">规矩里的极致</h3>
+                        <p class="card__text">
+                            紫禁城的角楼有"九梁十八柱七十二脊"之说，三重檐、多角交错，结构极为复杂，
+                            外观却对称端庄。官式建筑用最严格的程式，把复杂藏进秩序里。
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 结语 ===== -->
+        <section class="section">
+            <div class="wrap split reveal">
+                <div class="split__body">
+                    <h3>差异之下，是同一套语法</h3>
+                    <p>
+                        无论是徽州的天井、闽西的圆楼，还是苏州的曲廊，用的都是柱、梁、枋、檩与榫卯；
+                        变的是院落形状、墙体材料和装饰分寸。这正是中国古建筑有趣的地方——
+                        它不是靠一种标准答案覆盖全国，而是把同一套语法讲出了各地口音。
+                    </p>
+                    <a class="card__more" href="visit.html">看看去哪儿看真房子</a>
+                </div>
+                <div class="split__media">
+                    <img src="images/roof-tile.jpg" alt="青瓦屋面上成排的瓦当" loading="lazy" width="1400" height="933">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== 灯箱 ===== -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="图片放大查看">
+        <button class="lightbox__close" type="button" aria-label="关闭">×</button>
+        <div>
+            <img src="images/roof-tile.jpg" alt="">
+            <p class="lightbox__cap"></p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="index.html">
+                        <span class="brand__seal">营</span>
+                        <span class="brand__text">
+                            <span class="brand__name">营造</span>
+                            <span class="brand__sub">Chinese Architecture</span>
+                        </span>
+                    </a>
+                    <p>
+                        一个关于中国古建筑的非商业文化科普站点，内容用于课程学习与交流。
+                        图文素材均为原创设计或自行拍摄合成，欢迎指正。
+                    </p>
+                </div>
+
+                <div>
+                    <h4>站点导览</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页 · 营造</a></li>
+                        <li><a href="history.html">千年营造</a></li>
+                        <li><a href="structure.html">榫卯斗拱</a></li>
+                        <li><a href="gallery.html">地域流派</a></li>
+                        <li><a href="visit.html">游赏指南</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>延伸阅读</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.dpm.org.cn/" target="_blank" rel="noopener">故宫博物院</a></li>
+                        <li><a href="http://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a></li>
+                        <li><a href="http://www.ncha.gov.cn/" target="_blank" rel="noopener">国家文物局</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>制作与联系</h4>
+                    <ul class="footer-contact">
+                        <li><span>制作</span><span>何鑫 · 计算机科学与技术（专升本）17班</span></li>
+                        <li><span>指导</span><span>朱老师</span></li>
+                        <li><span>邮箱</span><span>hythx@qq.com</span></li>
+                        <li><span>微信</span><span>hythx</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> 营造 · 中国古建筑文化站　保留所有权利</span>
+                <span>本页面为 Web 前端课程期末作品，禁止商用转载</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="backtop" type="button" aria-label="回到页面顶部">↑</button>
+
+    <script src="css/script.js"></script>
+</body>
+
+</html>

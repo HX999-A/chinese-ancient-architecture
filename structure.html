@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>榫卯斗拱 · 不用一钉的木构智慧｜营造</title>
+    <meta name="description" content="用图解拆开中国古建筑的木构节点：榫卯如何咬合、斗拱如何层层出挑、屋顶形制如何区分等级。">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" title="返回首页">
+                <span class="brand__seal">营</span>
+                <span class="brand__text">
+                    <span class="brand__name">营造</span>
+                    <span class="brand__sub">Chinese Architecture</span>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="主导航">
+                <a href="index.html">首页</a>
+                <a href="history.html">千年营造</a>
+                <a href="structure.html" class="is-active">榫卯斗拱</a>
+                <a href="gallery.html">地域流派</a>
+                <a href="visit.html">游赏指南</a>
+            </nav>
+
+            <button class="audio-btn" type="button" aria-label="开关背景音乐">
+                <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <em>音乐 关</em>
+            </button>
+
+            <button class="nav-toggle" type="button" aria-label="展开导航菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <audio id="bgm" src="audio/guzheng-ambient.mp3" loop preload="none"></audio>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero__bg" style="background-image:url('images/dougong.jpg')" role="img"
+                aria-label="仰视视角下层层咬合的木构斗拱"></div>
+            <div class="wrap">
+                <nav class="crumb" aria-label="当前位置">
+                    <a href="index.html">首页</a><span>/</span><em>榫卯斗拱</em>
+                </nav>
+                <p class="page-hero__no">CHAPTER 02</p>
+                <h1 class="page-hero__title">榫卯斗拱</h1>
+                <p class="page-hero__desc">
+                    中国木构的厉害之处，不在某根木头有多粗，而在于"交接"这两个字——
+                    凸出的叫榫，凹进的叫卯，一凸一凹之间，力被分散，也被消化。
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 浮动图文：斗拱 ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">斗</span>
+                        <h2 class="sec-head__title">
+                            斗拱：屋檐下的一朵木花
+                            <em>Bracket Sets</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">本段采用图片左浮动 + 文字环绕的排版方式，演示传统的图文混排。</p>
+                </div>
+
+                <div class="reveal clearfix">
+                    <figure class="float-figure">
+                        <img src="images/dougong.jpg" alt="斗拱细部：方形斗与弓形拱层层叠垒" loading="lazy" width="1200"
+                            height="900">
+                        <figcaption>斗拱细部 · 方木为"斗"，弓木为"拱"，层层叠垒</figcaption>
+                    </figure>
+
+                    <p>
+                        在柱头之上、屋檐之下，有一组不断重复的木构件：方形的木块叫"斗"，弓形的横木叫"拱"，
+                        二者交错叠垒，向外一层层挑出，这就是斗拱。它看起来像装饰，实质上是把屋面重量
+                        层层传递到柱子上的承重结构。
+                    </p>
+                    <p>
+                        更妙的是它的"弹性"。地震来时，构件之间留有微小缝隙，可以错动、可以回弹，
+                        把瞬间的冲击化成缓慢的晃动。这也是为什么许多木构殿宇历经数百年地震仍然站立——
+                        它不硬顶，而是顺势卸力。
+                    </p>
+                    <p>
+                        斗拱还是等级的标尺。唐宋的斗拱硕大雄壮，几乎占去檐下三分之一的高度；
+                        明清之后，斗拱尺寸缩小、排列变密，装饰意味渐浓。所以看一座老房子的年代，
+                        先抬头看它的斗拱大小，往往八九不离十。
+                    </p>
+                    <p class="muted">
+                        阅读提示：本页所有图片均为原创合成素材，仅用于说明构造关系，不作为测绘依据。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 三种榫卯图解 ===== -->
+        <section class="section section--paper">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">榫</span>
+                        <h2 class="sec-head__title">
+                            三种常见的榫卯
+                            <em>Three Joints</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">手绘线稿（SVG 内联绘制），示意构件之间的咬合关系。</p>
+                </div>
+
+                <div class="joints">
+                    <figure class="joint reveal">
+                        <svg viewBox="0 0 220 150" role="img" aria-label="燕尾榫示意图">
+                            <!-- 左构件：带燕尾凸榫 -->
+                            <path d="M12 40 h74 l6 -12 h20 l6 12 h34 v70 h-34 l-6 12 h-20 l-6 -12 H12 Z" />
+                            <!-- 右构件：带燕尾凹槽 -->
+                            <path d="M146 38 v74" stroke-dasharray="5 5" />
+                            <path d="M198 38 h10 v74 h-10" />
+                            <circle cx="130" cy="75" r="2.4" />
+                            <text x="14" y="132">构件 A</text>
+                            <text x="160" y="132">构件 B</text>
+                        </svg>
+                        <figcaption>
+                            <strong>燕尾榫</strong>
+                            <span>榫头外宽内窄，像燕子的尾巴。越往外拉越咬得紧，多用于需要抗拉的连接。</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="joint reveal" data-delay="1">
+                        <svg viewBox="0 0 220 150" role="img" aria-label="透榫示意图">
+                            <!-- 柱 -->
+                            <rect x="150" y="14" width="46" height="122" rx="2" />
+                            <!-- 枋，右侧榫头穿出柱身 -->
+                            <path d="M14 58 h108 v34 H14 Z" />
+                            <path d="M122 64 h60 v22 h-60" />
+                            <!-- 卯口虚线 -->
+                            <path d="M150 64 v22 h32" stroke-dasharray="4 4" />
+                            <text x="20" y="126">枋</text>
+                            <text x="160" y="126">柱</text>
+                        </svg>
+                        <figcaption>
+                            <strong>透榫</strong>
+                            <span>榫头穿透柱身并露头，靠销钉锁住。做法直接、受力可靠，是梁柱相接的常规选择。</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="joint reveal" data-delay="2">
+                        <svg viewBox="0 0 220 150" role="img" aria-label="抱肩榫示意图">
+                            <!-- 腿足 -->
+                            <path d="M86 10 h34 v130 h-34 Z" />
+                            <!-- 牙板斜肩抱合 -->
+                            <path d="M120 44 l56 22 v18 l-56 -22" />
+                            <path d="M120 46 l0 40" stroke-dasharray="4 4" />
+                            <!-- 45 度抱肩线 -->
+                            <path d="M120 44 l22 9" />
+                            <text x="60" y="150">腿足</text>
+                            <text x="146" y="150">牙板</text>
+                        </svg>
+                        <figcaption>
+                            <strong>抱肩榫</strong>
+                            <span>腿足与牙板以 45° 斜肩相抱，正面看不到接口。家具与装修中常见的"藏拙"手法。</span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <p class="muted mt-m">
+                    示意图为教学简化处理，实际榫卯尚有鸡舌榫、粽角榫、走马销等多种变化，
+                    在不同地区、不同构件上各有用法。
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 屋顶形制表格 ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">顶</span>
+                        <h2 class="sec-head__title">
+                            看屋顶，识等级
+                            <em>Roof Types</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">屋顶是中国古建筑最"说话"的部分：形式即身份。</p>
+                </div>
+
+                <div class="table-wrap reveal">
+                    <table>
+                        <caption>五种主要屋顶形制对照表</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">形制</th>
+                                <th scope="col">结构特征</th>
+                                <th scope="col">等级</th>
+                                <th scope="col">典型实例</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>庑殿顶</strong></td>
+                                <td>四面坡、一条正脊四条垂脊，又称"四阿顶"</td>
+                                <td>最高，仅用于皇家主殿</td>
+                                <td>故宫太和殿（重檐庑殿）</td>
+                            </tr>
+                            <tr>
+                                <td><strong>歇山顶</strong></td>
+                                <td>上半为两坡、下半四面出坡，共九脊</td>
+                                <td>次高，宫殿、庙宇常见</td>
+                                <td>天安门城楼、智化寺大殿</td>
+                            </tr>
+                            <tr>
+                                <td><strong>悬山顶</strong></td>
+                                <td>两坡出际，檩木挑出山墙之外</td>
+                                <td>中等，民间广泛使用</td>
+                                <td>山西、福建一带的祠庙与民居</td>
+                            </tr>
+                            <tr>
+                                <td><strong>硬山顶</strong></td>
+                                <td>两坡，屋面与山墙齐平，不出挑</td>
+                                <td>较低，防火性能好</td>
+                                <td>北方四合院的正房与厢房</td>
+                            </tr>
+                            <tr>
+                                <td><strong>攒尖顶</strong></td>
+                                <td>数条垂脊交汇于顶部宝顶</td>
+                                <td>多用于亭、塔、坛庙</td>
+                                <td>天坛祈年殿（三重檐圆形攒尖）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="grid grid--2 mt-l">
+                    <div class="reveal">
+                        <h3 class="card__title">屋顶为什么是弯的</h3>
+                        <p>
+                            屋面不是一条直线，而是"上陡下缓"的凹曲线，屋檐四角再向上翘起，称"反宇"。
+                            这样既能让雨水抛得更远、保护柱础，又能让沉重的大屋顶看上去轻盈欲飞。
+                        </p>
+                    </div>
+                    <div class="reveal" data-delay="1">
+                        <h3 class="card__title">台基与开间</h3>
+                        <p>
+                            屋顶之下是台基。重要的殿宇坐在"须弥座"上，层层叠涩；开间则以奇数递增，
+                            九间、十一间为尊。抬头看屋顶，低头看台基，一座建筑的身份就写在这两头。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 术语表 + 观察清单 ===== -->
+        <section class="section section--paper">
+            <div class="wrap split">
+                <div class="reveal">
+                    <div class="sec-head__main" style="margin-bottom:28px;">
+                        <span class="sec-head__seal">辞</span>
+                        <h2 class="sec-head__title">六个关键词<em>Glossary</em></h2>
+                    </div>
+                    <dl class="term-list">
+                        <dt>斗拱</dt>
+                        <dd>柱顶与屋檐之间的承托构件组，由斗、拱、昂等组成，兼具承重、出檐与等级标识作用。</dd>
+                        <dt>举折</dt>
+                        <dd>宋式确定屋面曲线的做法，逐槫折算高度，使屋面形成和缓的凹曲面。</dd>
+                        <dt>侧脚</dt>
+                        <dd>檐柱柱脚略向外撇、柱头略向内倾，使构架产生向心的稳定感。</dd>
+                        <dt>生起</dt>
+                        <dd>角柱比平柱略高，且自中间向两端逐渐升高，令檐口呈现柔和的弧线。</dd>
+                        <dt>收分</dt>
+                        <dd>柱身上细下粗的比例变化，既符合受力，也让柱子显得挺拔有力。</dd>
+                        <dt>材分制</dt>
+                        <dd>《营造法式》确立的模数制度，以"材"的高宽为基准推算全部构件尺寸。</dd>
+                    </dl>
+                </div>
+
+                <div class="reveal" data-delay="1">
+                    <div class="sec-head__main" style="margin-bottom:28px;">
+                        <span class="sec-head__seal">看</span>
+                        <h2 class="sec-head__title">现场观察清单<em>Checklist</em></h2>
+                    </div>
+                    <ul class="dot-list">
+                        <li>先退到院中看整体轮廓：屋顶是庑殿还是歇山？几重檐？</li>
+                        <li>再抬头看斗拱：是大而疏（偏早期），还是小而密（偏晚期）？</li>
+                        <li>数一数正面开间：三、五、七、九，等级高低一眼便知。</li>
+                        <li>看柱子是否微微内倾，感受"侧脚"带来的稳定感。</li>
+                        <li>看屋面曲线的起翘处，注意戗脊上的脊兽数量。</li>
+                        <li>最后看彩画与瓦色：黄琉璃属皇家，青瓦白墙归民居。</li>
+                    </ul>
+                    <p class="mt-m"><a class="btn btn--ink" href="gallery.html">去图鉴里对照着看</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="index.html">
+                        <span class="brand__seal">营</span>
+                        <span class="brand__text">
+                            <span class="brand__name">营造</span>
+                            <span class="brand__sub">Chinese Architecture</span>
+                        </span>
+                    </a>
+                    <p>
+                        一个关于中国古建筑的非商业文化科普站点，内容用于课程学习与交流。
+                        图文素材均为原创设计或自行拍摄合成，欢迎指正。
+                    </p>
+                </div>
+
+                <div>
+                    <h4>站点导览</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页 · 营造</a></li>
+                        <li><a href="history.html">千年营造</a></li>
+                        <li><a href="structure.html">榫卯斗拱</a></li>
+                        <li><a href="gallery.html">地域流派</a></li>
+                        <li><a href="visit.html">游赏指南</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>延伸阅读</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.dpm.org.cn/" target="_blank" rel="noopener">故宫博物院</a></li>
+                        <li><a href="http://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a></li>
+                        <li><a href="http://www.ncha.gov.cn/" target="_blank" rel="noopener">国家文物局</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>制作与联系</h4>
+                    <ul class="footer-contact">
+                        <li><span>制作</span><span>何鑫 · 计算机科学与技术（专升本）17班</span></li>
+                        <li><span>指导</span><span>朱老师</span></li>
+                        <li><span>邮箱</span><span>hythx@qq.com</span></li>
+                        <li><span>微信</span><span>hythx</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> 营造 · 中国古建筑文化站　保留所有权利</span>
+                <span>本页面为 Web 前端课程期末作品，禁止商用转载</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="backtop" type="button" aria-label="回到页面顶部">↑</button>
+
+    <script src="css/script.js"></script>
+</body>
+
+</html>

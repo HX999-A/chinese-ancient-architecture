@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>游赏指南 · 去看一座真房子｜营造</title>
+    <meta name="description" content="中国古建筑实地参访指南：五处代表建筑的看点与贴士，并提供在线预约表单。">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" title="返回首页">
+                <span class="brand__seal">营</span>
+                <span class="brand__text">
+                    <span class="brand__name">营造</span>
+                    <span class="brand__sub">Chinese Architecture</span>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="主导航">
+                <a href="index.html">首页</a>
+                <a href="history.html">千年营造</a>
+                <a href="structure.html">榫卯斗拱</a>
+                <a href="gallery.html">地域流派</a>
+                <a href="visit.html" class="is-active">游赏指南</a>
+            </nav>
+
+            <button class="audio-btn" type="button" aria-label="开关背景音乐">
+                <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <em>音乐 关</em>
+            </button>
+
+            <button class="nav-toggle" type="button" aria-label="展开导航菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <audio id="bgm" src="audio/guzheng-ambient.mp3" loop preload="none"></audio>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero__bg" style="background-image:url('images/corner-tower.jpg')" role="img"
+                aria-label="雪夜中的宫城角楼"></div>
+            <div class="wrap">
+                <nav class="crumb" aria-label="当前位置">
+                    <a href="index.html">首页</a><span>/</span><em>游赏指南</em>
+                </nav>
+                <p class="page-hero__no">CHAPTER 04</p>
+                <h1 class="page-hero__title">游赏指南</h1>
+                <p class="page-hero__desc">
+                    图片看得再多，也不如站在檐下抬头一次。这里整理了五处值得专程去看的房子，
+                    以及一份可以照着走的观察顺序。
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 参观信息表 ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">游</span>
+                        <h2 class="sec-head__title">
+                            五处值得专程去看
+                            <em>Five Places</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">门票与开放时间请以景区当日公告为准，建议出发前再确认一次。</p>
+                </div>
+
+                <div class="table-wrap reveal">
+                    <table>
+                        <caption>古建筑参访信息参考表</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">建筑</th>
+                                <th scope="col">所在地</th>
+                                <th scope="col">年代</th>
+                                <th scope="col">一定要看</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>佛光寺东大殿</strong></td>
+                                <td>山西五台山</td>
+                                <td>唐 · 857 年</td>
+                                <td>现存最早的木构殿宇之一，斗拱硕大、出檐近四米</td>
+                            </tr>
+                            <tr>
+                                <td><strong>应县木塔</strong></td>
+                                <td>山西应县</td>
+                                <td>辽 · 1056 年</td>
+                                <td>通高 67.31 米，九个结构层，全木无钉</td>
+                            </tr>
+                            <tr>
+                                <td><strong>紫禁城</strong></td>
+                                <td>北京</td>
+                                <td>明 · 1406—1420 年</td>
+                                <td>太和殿重檐庑殿、三台须弥座、角楼的三重檐</td>
+                            </tr>
+                            <tr>
+                                <td><strong>苏州古典园林</strong></td>
+                                <td>江苏苏州</td>
+                                <td>宋至清</td>
+                                <td>月洞门框景、曲廊借景、粉墙黛瓦的比例</td>
+                            </tr>
+                            <tr>
+                                <td><strong>福建土楼</strong></td>
+                                <td>福建龙岩、漳州</td>
+                                <td>明至近代</td>
+                                <td>一米余厚的夯土外墙与环形木廊的向心结构</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 参观顺序 + 贴士 ===== -->
+        <section class="section section--paper">
+            <div class="wrap split">
+                <div class="reveal">
+                    <div class="sec-head__main" style="margin-bottom:28px;">
+                        <span class="sec-head__seal">序</span>
+                        <h2 class="sec-head__title">六步看懂一座殿<em>How to Look</em></h2>
+                    </div>
+                    <ol class="num-list">
+                        <li>站在中轴线上退到最远处，先看整体比例：屋顶与台基各占多少。</li>
+                        <li>数屋顶的脊与檐：几重檐、什么顶，等级大致就定了。</li>
+                        <li>走近看斗拱：大小、疏密、是否有"昂"嘴伸出。</li>
+                        <li>数开间、看柱子：是否侧脚、是否生起、柱础是什么样式。</li>
+                        <li>进殿抬头看梁架：抬梁还是穿斗，是否用减柱造。</li>
+                        <li>最后看细节：瓦当纹样、彩画题材、脊兽数量。</li>
+                    </ol>
+                </div>
+
+                <div class="reveal" data-delay="1">
+                    <div class="sec-head__main" style="margin-bottom:28px;">
+                        <span class="sec-head__seal">诫</span>
+                        <h2 class="sec-head__title">五条参访贴士<em>Tips</em></h2>
+                    </div>
+                    <ul class="dot-list">
+                        <li>殿内多为木构彩画，禁止使用闪光灯，也不要触摸柱子与壁画。</li>
+                        <li>上午九点前光线斜射，最适合拍斗拱与出檐的层次。</li>
+                        <li>雨后与雪后是观察屋面曲线最好的时候，注意台阶防滑。</li>
+                        <li>尽量跟随讲解或提前做功课，否则很容易"看了个热闹"。</li>
+                        <li>山区古建早晚温差大，五月与十月是最舒服的参访季节。</li>
+                    </ul>
+                    <p class="muted mt-m">
+                        小提示：可先在本站「榫卯斗拱」页熟悉术语，现场对照会轻松很多。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 预约表单 ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">约</span>
+                        <h2 class="sec-head__title">
+                            预约一次讲解
+                            <em>Booking Form</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">本表单为课程作品中的演示功能，提交后不会真实发送邮件。</p>
+                </div>
+
+                <form class="form-card reveal" id="visit-form" novalidate>
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="f-name">姓名<span class="req">*</span></label>
+                            <input type="text" id="f-name" name="name" placeholder="请输入您的姓名" autocomplete="name">
+                        </div>
+                        <div class="field">
+                            <label for="f-email">邮箱<span class="req">*</span></label>
+                            <input type="email" id="f-email" name="email" placeholder="用于接收参访手册" autocomplete="email">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="f-tel">手机号</label>
+                            <input type="tel" id="f-tel" name="tel" placeholder="选填，便于临时改期通知" autocomplete="tel">
+                        </div>
+                        <div class="field">
+                            <label for="f-date">计划参观日期<span class="req">*</span></label>
+                            <input type="date" id="f-date" name="date">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="f-place">想去的地方</label>
+                            <select id="f-place" name="place">
+                                <option value="gufoguang">五台山 · 佛光寺东大殿</option>
+                                <option value="muta">应县 · 木塔</option>
+                                <option value="gugong">北京 · 紫禁城</option>
+                                <option value="suzhou">苏州 · 古典园林</option>
+                                <option value="tulou">福建 · 土楼</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="f-num">同行人数</label>
+                            <input type="number" id="f-num" name="people" min="1" max="30" value="2">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field field--full">
+                            <label>希望的形式</label>
+                            <div class="choice-group">
+                                <label class="choice"><input type="radio" name="mode" value="self" checked>自由参观</label>
+                                <label class="choice"><input type="radio" name="mode" value="guide">讲解陪同</label>
+                                <label class="choice"><input type="radio" name="mode" value="study">研学小组</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field field--full">
+                            <label>感兴趣的内容（可多选）</label>
+                            <div class="choice-group">
+                                <label class="choice"><input type="checkbox" name="topic" value="dougong" checked>斗拱与榫卯</label>
+                                <label class="choice"><input type="checkbox" name="topic" value="roof">屋顶形制</label>
+                                <label class="choice"><input type="checkbox" name="topic" value="garden">园林借景</label>
+                                <label class="choice"><input type="checkbox" name="topic" value="folk">地域民居</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field field--full">
+                            <label for="f-msg">想说的话</label>
+                            <textarea id="f-msg" name="message" placeholder="例如：想重点了解唐宋斗拱的区别，希望安排两小时左右的讲解。"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="btn--submit" type="submit">提交预约</button>
+                        <span class="form-tip">带 * 为必填项，提交前请确认邮箱可用。</span>
+                    </div>
+
+                    <p class="form-msg" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===== 音频说明区：让人声与古琴一起出现 ===== -->
+        <section class="section section--tight">
+            <div class="wrap reveal">
+                <div class="split">
+                    <div class="split__body">
+                        <span class="tag">声 景</span>
+                        <h3>点开右上角的音符</h3>
+                        <p>
+                            站点内置了一段原创合成的五声音阶拨弦曲《檐下听雨》。
+                            旋律取 D 宫五声，用衰减正弦叠加模拟拨弦的泛音，再混入低频持续音与混响，
+                            希望你在读这些文字时，耳边能有一点檐角风铃的余地。
+                        </p>
+                        <p class="muted">音频文件位于 audio 目录，可独立播放。</p>
+                    </div>
+                    <div class="split__media">
+                        <img src="images/ink-mountain.jpg" alt="水墨远山与云雾" loading="lazy" width="1600" height="900">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="index.html">
+                        <span class="brand__seal">营</span>
+                        <span class="brand__text">
+                            <span class="brand__name">营造</span>
+                            <span class="brand__sub">Chinese Architecture</span>
+                        </span>
+                    </a>
+                    <p>
+                        一个关于中国古建筑的非商业文化科普站点，内容用于课程学习与交流。
+                        图文素材均为原创设计或自行拍摄合成，欢迎指正。
+                    </p>
+                </div>
+
+                <div>
+                    <h4>站点导览</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页 · 营造</a></li>
+                        <li><a href="history.html">千年营造</a></li>
+                        <li><a href="structure.html">榫卯斗拱</a></li>
+                        <li><a href="gallery.html">地域流派</a></li>
+                        <li><a href="visit.html">游赏指南</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>延伸阅读</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.dpm.org.cn/" target="_blank" rel="noopener">故宫博物院</a></li>
+                        <li><a href="http://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a></li>
+                        <li><a href="http://www.ncha.gov.cn/" target="_blank" rel="noopener">国家文物局</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>制作与联系</h4>
+                    <ul class="footer-contact">
+                        <li><span>制作</span><span>何鑫 · 计算机科学与技术（专升本）17班</span></li>
+                        <li><span>指导</span><span>朱老师</span></li>
+                        <li><span>邮箱</span><span>hythx@qq.com</span></li>
+                        <li><span>微信</span><span>hythx</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> 营造 · 中国古建筑文化站　保留所有权利</span>
+                <span>本页面为 Web 前端课程期末作品，禁止商用转载</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="backtop" type="button" aria-label="回到页面顶部">↑</button>
+
+    <script src="css/script.js"></script>
+</body>
+
+</html>

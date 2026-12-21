@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>营造 · 中国古建筑文化站｜一榫一卯见天地</title>
+    <meta name="description" content="营造是以中国古建筑为主题的文化科普站点，从木构榫卯、屋顶形制到地域流派，带你读懂中式营造的智慧与美学。">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- ===== 顶部导航（全站统一模板） ===== -->
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" title="返回首页">
+                <span class="brand__seal">营</span>
+                <span class="brand__text">
+                    <span class="brand__name">营造</span>
+                    <span class="brand__sub">Chinese Architecture</span>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="主导航">
+                <a href="index.html" class="is-active">首页</a>
+                <a href="history.html">千年营造</a>
+                <a href="structure.html">榫卯斗拱</a>
+                <a href="gallery.html">地域流派</a>
+                <a href="visit.html">游赏指南</a>
+            </nav>
+
+            <button class="audio-btn" type="button" aria-label="开关背景音乐">
+                <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <em>音乐 关</em>
+            </button>
+
+            <button class="nav-toggle" type="button" aria-label="展开导航菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 背景音乐：原创合成的五声音阶拨弦曲 -->
+    <audio id="bgm" src="audio/guzheng-ambient.mp3" loop preload="none"></audio>
+
+    <main>
+        <!-- ===== 首屏：飞檐夕照 ===== -->
+        <section class="hero">
+            <div class="hero__bg" role="img" aria-label="黄昏时分层层叠叠的中国古建筑飞檐"></div>
+            <div class="wrap hero__inner">
+                <div>
+                    <p class="hero__kicker">CHINESE ANCIENT ARCHITECTURE · 2026</p>
+                    <h1 class="hero__title">
+                        营造
+                        <small>一榫一卯见天地</small>
+                    </h1>
+                    <p class="hero__desc">
+                        不用一颗铁钉，却能立千年而不倒；只有木、土、瓦、石，却装得下中国人对天地的想象。
+                        这里记录中国古建筑的营造之道——从榫卯的咬合，到屋顶的曲线，再到一座座村落的生长方式。
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn" href="structure.html">走进榫卯</a>
+                        <a class="btn" href="gallery.html">观览流派</a>
+                    </div>
+                </div>
+                <p class="hero__verse">如鸟斯革　如翚斯飞</p>
+            </div>
+            <p class="hero__scroll">向下滚动</p>
+        </section>
+
+        <!-- ===== 引言：木构之始 ===== -->
+        <section class="section">
+            <div class="wrap split reveal">
+                <div class="split__media">
+                    <img src="images/dougong.jpg" alt="仰视视角下的木构斗拱，榫卯层层咬合" width="1200" height="900">
+                </div>
+                <div class="split__body">
+                    <span class="tag">营 造 之 始</span>
+                    <h3>以木为骨，以土为基</h3>
+                    <p class="lead">
+                        中国建筑的主流，是"木构"的路子。立柱、横梁、穿枋彼此穿插，靠榫卯咬合受力，
+                        墙体只起分隔作用——所谓"墙倒屋不塌"，说的正是这套独立的木框架。
+                    </p>
+                    <p>
+                        早在七千年前的河姆渡，先民已在湿地之上架起干栏式长屋；到宋代，李诫编成《营造法式》，
+                        把"以材为祖"的模数制度写成国家规范。一套体系延续千年，靠的不是某位匠人的天才，
+                        而是一代代人对材料、尺度与力学的默契。
+                    </p>
+                    <a class="card__more" href="history.html">看千年营造的脉络</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 三大特征 ===== -->
+        <section class="section section--paper">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">叁</span>
+                        <h2 class="sec-head__title">
+                            读懂中式营造的三个入口
+                            <em>Three Keys</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">结构、院落、山水，是理解中国古建筑最省力的三条线索。</p>
+                </div>
+
+                <div class="grid grid--3">
+                    <article class="card reveal">
+                        <p class="card__no">KEY 01</p>
+                        <h3 class="card__title">木构为骨</h3>
+                        <p class="card__text">
+                            柱、梁、枋、檩层层叠搭，节点全靠榫卯。构件可拆可换，震时以柔克刚，
+                            这正是许多木构殿宇能跨越数百次地震的原因。
+                        </p>
+                        <a class="card__more" href="structure.html">拆开一个节点</a>
+                    </article>
+
+                    <article class="card reveal" data-delay="1">
+                        <p class="card__no">KEY 02</p>
+                        <h3 class="card__title">院落为心</h3>
+                        <p class="card__text">
+                            从四合院到紫禁城，都是"院子"的层层嵌套。中轴对称、主次分明，
+                            把长幼尊卑的秩序安放在平面上，也把天光雨雪引进日常生活。
+                        </p>
+                        <a class="card__more" href="gallery.html">看看各地方院</a>
+                    </article>
+
+                    <article class="card reveal" data-delay="2">
+                        <p class="card__no">KEY 03</p>
+                        <h3 class="card__title">山水为境</h3>
+                        <p class="card__text">
+                            园林不求规模，只求"虽由人作，宛自天开"。月洞门框景、借景、对景，
+                            一堵白墙也能把四季收进一个转角。
+                        </p>
+                        <a class="card__more" href="gallery.html">走进江南园林</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 数据一览 ===== -->
+        <section class="section section--tight">
+            <div class="wrap">
+                <div class="stats reveal">
+                    <div class="stats__item">
+                        <p class="stats__num"><span data-count="7000">7000</span><i>年</i></p>
+                        <p class="stats__label">河姆渡干栏式建筑</p>
+                    </div>
+                    <div class="stats__item">
+                        <p class="stats__num"><span data-count="67.31">67.31</span><i>米</i></p>
+                        <p class="stats__label">应县木塔通高</p>
+                    </div>
+                    <div class="stats__item">
+                        <p class="stats__num"><span data-count="1103">1103</span><i>年</i></p>
+                        <p class="stats__label">《营造法式》颁行</p>
+                    </div>
+                    <div class="stats__item">
+                        <p class="stats__num"><span data-count="11">11</span><i>间</i></p>
+                        <p class="stats__label">太和殿面阔开间</p>
+                    </div>
+                </div>
+                <p class="muted mt-s">注：开间以奇数为尊，太和殿面阔十一间，是现存古建筑中开间数最多的一座。</p>
+            </div>
+        </section>
+
+        <!-- ===== 图鉴预览 ===== -->
+        <section class="section">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">观</span>
+                        <h2 class="sec-head__title">
+                            四方之筑
+                            <em>Regional Types</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">同样是木与瓦，江南、徽州、闽南长出了完全不同的表情。</p>
+                </div>
+
+                <div class="gallery">
+                    <figure class="gal-item reveal" data-cap="徽州古村落 · 白墙黛瓦与跌落的马头墙">
+                        <img src="images/huizhou.jpg" alt="徽州古村落的马头墙与青石板路" loading="lazy" width="1100" height="1466">
+                        <figcaption class="gal-cap"><strong>徽州 · 马头墙</strong><span>HU IZHOU</span></figcaption>
+                    </figure>
+                    <figure class="gal-item reveal" data-delay="1" data-cap="江南园林 · 月洞门中的竹影与湖石">
+                        <img src="images/garden-moon.jpg" alt="苏州园林中的月洞门与竹影" loading="lazy" width="1200" height="900">
+                        <figcaption class="gal-cap"><strong>江南 · 月洞门</strong><span>JIANGNAN</span></figcaption>
+                    </figure>
+                    <figure class="gal-item reveal" data-delay="2" data-cap="福建土楼 · 夯土环廊围出的圆形天光">
+                        <img src="images/tulou.jpg" alt="福建土楼内部的圆形夯土墙与环形木廊" loading="lazy" width="1200" height="900">
+                        <figcaption class="gal-cap"><strong>闽西 · 土楼</strong><span>FUJIAN</span></figcaption>
+                    </figure>
+                </div>
+                <p class="mt-m"><a class="btn btn--ink" href="gallery.html">查看完整图鉴</a></p>
+            </div>
+        </section>
+
+        <!-- ===== 影像区：视频 ===== -->
+        <section class="section section--paper">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="sec-head__main">
+                        <span class="sec-head__seal">影</span>
+                        <h2 class="sec-head__title">
+                            影像 · 营造
+                            <em>Site Film</em>
+                        </h2>
+                    </div>
+                    <p class="sec-head__aside">三分钟短片，讲清这个站点从选题到成页的思路。</p>
+                </div>
+
+                <div class="video-box reveal">
+                    <video controls preload="metadata" poster="images/cover-sunset.jpg" playsinline>
+                        <source src="video/demo.mp4" type="video/mp4">
+                        您的浏览器不支持 HTML5 视频，请升级浏览器或
+                        <a href="video/demo.mp4">下载观看</a>。
+                    </video>
+                    <div class="video-meta">
+                        <span><b>片名</b>　营造：一次关于中国古建筑的网页叙事</span>
+                        <span class="chip">16:9</span>
+                        <span class="chip">H.264</span>
+                        <span class="chip">含字幕与旁白</span>
+                    </div>
+                </div>
+                <p class="muted mt-s">
+                    视频以站点真实页面为画面素材，配合旁白与字幕讲解配色、版式与交互的设计理由。
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== 收尾引言 ===== -->
+        <section class="section">
+            <div class="wrap reveal">
+                <p class="quote">
+                    「凡构屋之制，皆以材为祖。」<br>
+                    —— 宋 · 李诫《营造法式》
+                </p>
+                <div class="split mt-l">
+                    <div class="split__body">
+                        <h3>把古建筑讲给更多人听</h3>
+                        <p>
+                            这些房子正在变老。木构件会糟朽，夯土会剥落，很多营造手艺只剩下最后几位传承人。
+                            做这个站点，是想用一张张图、一段段文字，把"为什么这样建"讲清楚——
+                            当人们知道飞檐为什么翘起、斗拱为什么层层出挑，保护才不只是口号。
+                        </p>
+                        <a class="card__more" href="visit.html">预约一次实地参访</a>
+                    </div>
+                    <div class="split__media">
+                        <img src="images/pagoda.jpg" alt="层层出檐的木塔仰视" loading="lazy" width="1100" height="1650">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== 页脚（全站统一模板） ===== -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="index.html">
+                        <span class="brand__seal">营</span>
+                        <span class="brand__text">
+                            <span class="brand__name">营造</span>
+                            <span class="brand__sub">Chinese Architecture</span>
+                        </span>
+                    </a>
+                    <p>
+                        一个关于中国古建筑的非商业文化科普站点，内容用于课程学习与交流。
+                        图文素材均为原创设计或自行拍摄合成，欢迎指正。
+                    </p>
+                </div>
+
+                <div>
+                    <h4>站点导览</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">首页 · 营造</a></li>
+                        <li><a href="history.html">千年营造</a></li>
+                        <li><a href="structure.html">榫卯斗拱</a></li>
+                        <li><a href="gallery.html">地域流派</a></li>
+                        <li><a href="visit.html">游赏指南</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>延伸阅读</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.dpm.org.cn/" target="_blank" rel="noopener">故宫博物院</a></li>
+                        <li><a href="http://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a></li>
+                        <li><a href="http://www.ncha.gov.cn/" target="_blank" rel="noopener">国家文物局</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>制作与联系</h4>
+                    <ul class="footer-contact">
+                        <li><span>制作</span><span>何鑫 · 计算机科学与技术（专升本）17班</span></li>
+                        <li><span>指导</span><span>朱老师</span></li>
+                        <li><span>邮箱</span><span>hythx@qq.com</span></li>
+                        <li><span>微信</span><span>hythx</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> 营造 · 中国古建筑文化站　保留所有权利</span>
+                <span>本页面为 Web 前端课程期末作品，禁止商用转载</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="backtop" type="button" aria-label="回到页面顶部">↑</button>
+
+    <script src="css/script.js"></script>
+</body>
+
+</html>
