@@ -2,8 +2,8 @@
 
 > 一榫一卯见天地，一瓦一檐藏春秋
 
-**在线访问**：<https://HX999-A.github.io/chinese-ancient-architecture/>
-**代码仓库**：<https://github.com/HX999-A/chinese-ancient-architecture>
+**在线访问**：<https://HX999-A.github.io/web/>
+**代码仓库**：<https://github.com/HX999-A/web>
 
 一个以**中国古建筑**为主题的传统文化科普站点，共 5 个页面，纯手写 HTML / CSS / JavaScript，
 **不依赖任何第三方框架或图标库**。全部图片、音频均为本项目原创素材。
